@@ -1,0 +1,7 @@
+{
+  "name": "pttr-webport",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  }
+}
